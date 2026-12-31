@@ -1,0 +1,10 @@
+<!-- TOAST — small messages at the bottom of the screen -->
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<template id="tpl-toast">
+  <div class="toast">
+    <i data-icon="check" class="toast__icon"></i>
+    <span class="toast__text" data-field="message"></span>
+    <button class="toast__action" type="button" hidden></button>
+  </div>
+</template>

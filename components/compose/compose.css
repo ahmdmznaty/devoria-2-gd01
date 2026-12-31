@@ -1,0 +1,8 @@
+/* 09 · compose — dummy layout */
+.compose-layer { position: fixed; z-index: 120; right: 90px; bottom: 0; }
+.compose-dummy { width: min(560px, calc(100vw - 32px)); height: min(560px, calc(100dvh - 90px)); border-radius: var(--r-xl) var(--r-xl) 0 0; }
+.compose-dummy .dummy__inner { flex: 1; }
+.compose-dummy [data-component="editor"] { flex: 1; display: flex; }
+.compose-dummy [data-component="editor"] > .dummy { flex: 1; }
+.compose-dummy > .dummy__info { right: 44px; }
+@media (max-width: 640px) { .compose-layer { inset: 0; } .compose-dummy { width: 100%; height: 100%; border-radius: 0; } }

@@ -1,0 +1,4 @@
+/* 05 · search-panel — dummy layout */
+.sdrop-dummy, .sfilters-dummy { position: absolute; top: 8px; left: 0; right: 0; z-index: 60; animation: pop var(--normal) var(--ease); }
+.sdrop-dummy { height: 300px; }
+.sfilters-dummy { height: 340px; }

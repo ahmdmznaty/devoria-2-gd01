@@ -1,0 +1,3 @@
+/* 06 · mail-list — dummy layout */
+.mlist-dummy__rows .dummy { cursor: pointer; }
+.mlist-dummy__rows .dummy:hover { border-color: var(--blue); }

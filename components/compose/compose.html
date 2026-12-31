@@ -1,0 +1,22 @@
+<!-- 09 · compose — TODO: build the New message window and the person card. Read README.md and look at preview.png -->
+<div class="compose-layer" hidden>
+  <div class="dummy dummy--float dummy--top compose-dummy">
+    <span class="dummy__num">09</span><button class="dummy__info" type="button" data-info="compose" title="Details" aria-label="Details">i</button>
+    <button class="icon-btn icon-btn--sm dummy__close" type="button" data-act="close" title="Close"><i data-icon="x"></i></button>
+    <b class="dummy__title">compose</b>
+    <small class="dummy__text">Header (minimize · bigger · close) · “To” chips + person card · subject · send · size · discard · save-draft question</small>
+    <div class="dummy__inner">
+      <div data-component="editor"></div>
+      <div data-component="schedule-menu"></div>
+    </div>
+  </div>
+</div>
+
+<!-- person card (part of this task) -->
+<template id="tpl-contact-card">
+  <div class="dummy dummy--sm">
+    <span class="dummy__num">09</span><button class="dummy__info" type="button" data-info="compose" title="Details" aria-label="Details">i</button>
+    <b class="dummy__title">person card</b>
+    <small class="dummy__text">Avatar · name · email · plan · joined date</small>
+  </div>
+</template>

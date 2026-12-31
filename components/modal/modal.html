@@ -1,0 +1,18 @@
+<!-- MODAL — the base popup. Other components put their content inside it. -->
+<template id="tpl-modal">
+  <div class="modal-backdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <header class="modal__head">
+        <div class="modal__titles">
+          <h2 class="modal__title" data-field="title"></h2>
+          <p class="modal__text" data-field="text"></p>
+        </div>
+        <button class="icon-btn icon-btn--sm modal__x" type="button" data-modal-close aria-label="Close">
+          <i data-icon="x"></i>
+        </button>
+      </header>
+      <div class="modal__body"></div>
+      <footer class="modal__actions"></footer>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,33 @@
+/* DUMMY INFO — full-screen task details (temporary) */
+.dinfo {
+  position: fixed; inset: 0; z-index: 400;
+  display: grid; place-items: center; padding: 24px;
+  background: rgba(5, 8, 25, .72);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  animation: fade var(--normal) var(--ease);
+}
+.dinfo__panel {
+  position: relative; width: min(1000px, 100%); max-height: 100%; overflow-y: auto;
+  padding: 30px 34px 34px; border-radius: var(--r-xl);
+  background: var(--surface); box-shadow: var(--shadow-lg);
+  animation: pop var(--normal) var(--ease);
+}
+.dinfo__close { position: absolute; top: 14px; left: 14px; }
+.dinfo__body { font-size: 15px; line-height: 1.75; color: var(--text); }
+.dinfo__body > * + * { margin-top: 12px; }
+.dinfo__body h2 { font-size: 24px; font-weight: 800; padding-left: 40px; }
+.dinfo__body h3 { font-size: 17px; font-weight: 800; margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+.dinfo__body ul, .dinfo__body ol { padding-right: 1.4em; }
+.dinfo__body ul { list-style: disc; }
+.dinfo__body li::marker { color: var(--blue); }
+.dinfo__body code { direction: ltr; unicode-bidi: embed; }
+.dinfo__body a { color: var(--blue); }
+.dinfo__shot { display: block; width: 100%; border-radius: var(--r-lg); border: 1px solid var(--line-2); box-shadow: var(--shadow-md); cursor: zoom-in; }
+.dinfo__table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.dinfo__table th, .dinfo__table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+.dinfo__table th { background: var(--surface-2); font-weight: 700; }
+.dinfo__table td:first-child { white-space: nowrap; direction: ltr; text-align: left; }
+.dinfo__check { list-style: none !important; padding-right: 0 !important; }
+.dinfo__check li { display: flex; gap: 8px; align-items: flex-start; }
+.dinfo__check li::before { content: ""; flex: 0 0 auto; width: 16px; height: 16px; margin-top: 6px; border-radius: var(--r-xs); border: 1.5px solid rgba(11, 18, 56, .3); }
+@media (max-width: 640px) { .dinfo { padding: 0; } .dinfo__panel { border-radius: 0; height: 100%; padding: 22px 16px; } }

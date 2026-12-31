@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--
+  SHARED UI — gallery of the small pieces every component uses.
+  Open it directly with Live Server:  /components/shared-ui/shared-ui.html
+  (The app itself uses shared-ui.css, shared-ui.js and icons.js.)
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DevoriaMail · Shared UI</title>
+  <link rel="stylesheet" href="shared-ui.css" />
+  <style>
+    body { padding: 32px 16px; }
+    .gallery { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .gallery h1 { font-size: 26px; font-weight: 800; letter-spacing: -.6px; }
+    .box { padding: 18px; border-radius: var(--r-xl); background: var(--surface); box-shadow: var(--shadow-sm), 0 0 0 1px var(--line); }
+    .box h2 { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 12px; }
+    .line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .tile { width: 84px; height: 50px; border-radius: var(--r-md); display: flex; align-items: flex-end; padding: 4px 6px; font-size: 10.5px; font-weight: 700; color: #fff; }
+  </style>
+</head>
+<body>
+  <main class="gallery">
+    <h1>Shared UI</h1>
+
+    <section class="box">
+      <h2>Colors</h2>
+      <div class="line">
+        <span class="tile" style="background:var(--navy)">navy</span>
+        <span class="tile" style="background:var(--cyan)">cyan</span>
+        <span class="tile" style="background:var(--blue)">blue</span>
+        <span class="tile" style="background:var(--purple)">purple</span>
+        <span class="tile" style="background:var(--grad)">grad</span>
+        <span class="tile" style="background:var(--danger)">danger</span>
+        <span class="tile" style="background:var(--star)">star</span>
+        <span class="tile" style="background:var(--note)">note</span>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Buttons</h2>
+      <div class="line">
+        <button class="btn btn--primary"><i data-icon="send"></i> Primary</button>
+        <button class="btn">Default</button>
+        <button class="btn btn--dark">Dark</button>
+        <button class="btn btn--ghost">Ghost</button>
+        <button class="btn btn--danger">Danger</button>
+        <button class="btn btn--danger-solid">Danger solid</button>
+        <button class="btn btn--sm">Small</button>
+        <button class="icon-btn"><i data-icon="star"></i></button>
+        <button class="icon-btn is-on"><i data-icon="star"></i></button>
+        <button class="link-btn">Link button</button>
+        <span class="seg"><button class="seg__btn is-on">Write</button><button class="seg__btn">Preview</button></span>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Inputs</h2>
+      <div class="line" style="align-items:flex-start">
+        <label class="field" style="width:240px"><span class="field__label">Label</span><input class="input" placeholder="Type here"><span class="field__hint">A small hint</span></label>
+        <label class="field" style="width:200px"><span class="field__label">Select</span><select class="select"><option>One</option><option>Two</option></select></label>
+        <label class="line" style="margin-top:30px"><input type="checkbox" checked> Checked</label>
+        <label class="line" style="margin-top:30px"><input type="checkbox"> Not checked</label>
+      </div>
+      <div class="form-error" style="margin-top:12px"><i data-icon="alert"></i> Something went wrong</div>
+    </section>
+
+    <section class="box">
+      <h2>Avatars · chips · badges · plans · keys</h2>
+      <div class="line">
+        <span class="avatar avatar--xs" style="--c:#6B3DF2">O</span>
+        <span class="avatar avatar--sm" style="--c:#14C9D6">MH</span>
+        <span class="avatar" style="--c:#2E6BF0">SA</span>
+        <span class="avatar avatar--lg" style="--c:#EC4899">KN</span>
+        <span class="avatar avatar--xl avatar--brand">DM</span>
+        <span class="chip" style="--c:#2E6BF0">Team</span>
+        <span class="chip" style="--c:#E5484D">Urgent</span>
+        <span class="chip" style="--c:#6B3DF2">Design</span>
+        <span class="badge">You</span>
+        <span class="badge badge--ghost">On this device</span>
+        <span class="plan-pill plan-pill--free">free</span>
+        <span class="plan-pill plan-pill--plus">plus</span>
+        <span class="plan-pill plan-pill--pro">pro</span>
+        <kbd>C</kbd><kbd>Ctrl</kbd><kbd>Enter</kbd>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Meter</h2>
+      <div style="display:grid;gap:10px;max-width:360px">
+        <div class="meter"><div class="meter__fill" style="width:20%"></div></div>
+        <div class="meter is-warn"><div class="meter__fill" style="width:80%"></div></div>
+        <div class="meter is-full"><div class="meter__fill" style="width:98%"></div></div>
+      </div>
+    </section>
+
+    <section class="box">
+      <h2>Dropdown menu</h2>
+      <div style="height:150px"><details class="menu" open>
+        <summary class="btn">Open menu <i data-icon="chevronDown"></i></summary>
+        <div class="menu__panel">
+          <div class="menu__title">Title</div>
+          <button class="menu__item"><i data-icon="mailOpen"></i> An item</button>
+          <div class="menu__sep"></div>
+          <button class="menu__item menu__item--danger"><i data-icon="trash"></i> Danger item</button>
+        </div>
+      </details></div>
+    </section>
+
+    <section class="box">
+      <h2>Markdown (.md)</h2>
+      <div class="md">
+        <h3>A heading</h3>
+        <p>Some <strong>bold</strong>, <em>italic</em>, <code>code</code> and a <a href="#">link</a>.</p>
+        <ul><li>A list item</li><li>Another one</li></ul>
+        <blockquote>A quote</blockquote>
+      </div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { hydrateIcons } from './icons.js';
+    hydrateIcons();
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!-- APP SHELL — the frame of the app: auth screen OR sidebar + topbar + one page -->
+
+<div class="auth-screen" data-screen="auth" data-component="auth" hidden></div>
+
+<div class="app" data-screen="mail" hidden>
+  <div class="app__sidebar" data-component="sidebar"></div>
+  <div class="app__backdrop" data-action="close-nav"></div>
+
+  <div class="app__main">
+    <div class="app__topbar" data-component="topbar"></div>
+
+    <main class="app__page">
+      <section class="page" data-page="list" data-component="mail-list" hidden></section>
+      <section class="page" data-page="email" data-component="mail-view" hidden></section>
+      <section class="page" data-page="contacts" data-component="contacts" hidden></section>
+    </main>
+  </div>
+</div>

@@ -1,0 +1,6 @@
+/* 03 · topbar — dummy layout */
+.topbar-dummy { position: relative; height: 100%; display: flex; align-items: stretch; padding: 8px 22px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.topbar-dummy__box { flex: 1; }
+.topbar-dummy__search { position: absolute; top: 100%; left: 22px; width: min(680px, calc(100% - 44px)); }
+.topbar-dummy__account { position: absolute; top: 100%; right: 22px; }
+@media (max-width: 640px) { .topbar-dummy { padding: 8px; } .topbar-dummy__search { left: 8px; width: calc(100% - 16px); } .topbar-dummy__account { right: 8px; } }

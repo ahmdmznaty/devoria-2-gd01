@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>DevoriaMail</title>
+  <meta name="description" content="DevoriaMail — a mail service built by Devoria engineers with HTML, CSS and JavaScript." />
+  <meta name="theme-color" content="#0B1238" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+
+  <!-- Shared first, then one stylesheet per component -->
+  <link rel="stylesheet" href="components/shared-ui/shared-ui.css" />
+  <link rel="stylesheet" href="components/app-shell/app-shell.css" />
+  <link rel="stylesheet" href="components/modal/modal.css" />
+  <link rel="stylesheet" href="components/toast/toast.css" />
+  <link rel="stylesheet" href="components/auth/auth.css" />
+  <link rel="stylesheet" href="components/sidebar/sidebar.css" />
+  <link rel="stylesheet" href="components/topbar/topbar.css" />
+  <link rel="stylesheet" href="components/account-menu/account-menu.css" />
+  <link rel="stylesheet" href="components/search-panel/search-panel.css" />
+  <link rel="stylesheet" href="components/mail-list/mail-list.css" />
+  <link rel="stylesheet" href="components/mail-row/mail-row.css" />
+  <link rel="stylesheet" href="components/mail-view/mail-view.css" />
+  <link rel="stylesheet" href="components/compose/compose.css" />
+  <link rel="stylesheet" href="components/editor/editor.css" />
+  <link rel="stylesheet" href="components/schedule-menu/schedule-menu.css" />
+  <link rel="stylesheet" href="components/labels/labels.css" />
+  <link rel="stylesheet" href="components/note-popup/note-popup.css" />
+  <link rel="stylesheet" href="components/plans-popup/plans-popup.css" />
+  <link rel="stylesheet" href="components/contacts/contacts.css" />
+  <link rel="stylesheet" href="components/dev-triggers/dev-triggers.css" />  <!-- temporary -->
+  <link rel="stylesheet" href="components/dummy-info/dummy-info.css" />  <!-- temporary -->
+</head>
+<body>
+  <!--
+    Each data-component="name" is filled from components/name/name.html
+    by js/core/loader.js. Open this project with VS Code Live Server.
+  -->
+  <div id="root" data-component="app-shell"></div>
+
+  <div data-component="compose"></div>
+  <div data-component="toast"></div>
+  <div data-component="dev-triggers"></div>  <!-- temporary testing tool -->
+  <div data-component="dummy-info"></div>  <!-- temporary: (i) task details -->
+
+  <!-- Components that only hold <template>s used by others -->
+  <div hidden data-component="modal"></div>
+  <div hidden data-component="labels"></div>
+  <div hidden data-component="note-popup"></div>
+  <div hidden data-component="plans-popup"></div>
+
+  <noscript>DevoriaMail needs JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

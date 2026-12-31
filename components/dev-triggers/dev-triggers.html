@@ -1,0 +1,45 @@
+<!-- DEV TRIGGERS — a temporary testing tool (ready part).
+     Opens screens and popups that have no buttons yet.
+     Remove it (and its lines in index.html and js/app.js) when every component is real. -->
+<div class="dev-triggers">
+  <div class="dev-triggers__panel" hidden>
+    <header class="dev-triggers__head">
+      <b>Triggers</b>
+      <small>Open things that have no buttons yet</small>
+    </header>
+
+    <div class="dev-triggers__group">
+      <div class="dev-triggers__title">Screens</div>
+      <button type="button" data-trigger="login"><span>01</span>Sign in</button>
+      <button type="button" data-trigger="register"><span>01</span>Create account</button>
+      <button type="button" data-trigger="inbox"><span>06</span>Inbox (list page)</button>
+      <button type="button" data-trigger="search"><span>06</span>Search results</button>
+      <button type="button" data-trigger="email"><span>08</span>Email page</button>
+      <button type="button" data-trigger="contacts"><span>15</span>Contacts</button>
+    </div>
+
+    <div class="dev-triggers__group">
+      <div class="dev-triggers__title">Popups</div>
+      <button type="button" data-trigger="drawer"><span>02</span>Sidebar drawer (phone)</button>
+      <button type="button" data-trigger="shortcuts"><span>03</span>Keyboard shortcuts</button>
+      <button type="button" data-trigger="account"><span>04</span>Account menu</button>
+      <button type="button" data-trigger="suggestions"><span>05</span>Search suggestions</button>
+      <button type="button" data-trigger="filters"><span>05</span>Search options</button>
+      <button type="button" data-trigger="compose"><span>09</span>New message</button>
+      <button type="button" data-trigger="schedule"><span>11</span>Schedule menu</button>
+      <button type="button" data-trigger="label-form"><span>12</span>Label form</button>
+      <button type="button" data-trigger="note"><span>13</span>Private note</button>
+      <button type="button" data-trigger="plans"><span>14</span>Plans &amp; storage</button>
+    </div>
+
+    <div class="dev-triggers__group">
+      <div class="dev-triggers__title">Ready parts</div>
+      <button type="button" data-trigger="toast"><span>✓</span>Toast</button>
+      <button type="button" data-trigger="modal"><span>✓</span>Modal</button>
+    </div>
+  </div>
+
+  <button class="dev-triggers__fab" type="button" data-trigger="toggle" title="Triggers" aria-label="Open triggers">
+    <i data-icon="zap"></i>
+  </button>
+</div>

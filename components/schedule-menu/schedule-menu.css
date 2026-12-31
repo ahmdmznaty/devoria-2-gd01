@@ -1,0 +1,4 @@
+/* 11 · schedule-menu — dummy layout */
+.schedule-dummy { position: relative; }
+.schedule-dummy__btn { cursor: pointer; }
+.schedule-dummy__panel { position: absolute; bottom: calc(100% + 8px); left: 0; width: 290px; height: 260px; z-index: 5; animation: pop var(--normal) var(--ease); }

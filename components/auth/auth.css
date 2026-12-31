@@ -1,0 +1,2 @@
+/* 01 · auth — dummy layout (replace with the real design) */
+.auth-dummy { min-height: 100vh; min-height: 100dvh; display: grid; padding: 24px; background: var(--bg); }

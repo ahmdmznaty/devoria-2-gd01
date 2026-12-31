@@ -1,0 +1,3 @@
+/* 08 · mail-view — dummy layout */
+.mview-dummy { max-width: 940px; margin: 0 auto; }
+.mview-dummy > .dummy { min-height: 70vh; }

@@ -1,0 +1,25 @@
+/* MODAL */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 150;
+  display: grid; place-items: center; padding: 20px;
+  background: rgba(11, 18, 56, .36);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  animation: fade var(--normal) var(--ease);
+}
+.modal {
+  width: min(100%, 440px); max-height: calc(100dvh - 40px); overflow-y: auto;
+  border-radius: var(--r-xl); background: var(--surface); box-shadow: var(--shadow-lg);
+  animation: pop var(--normal) var(--ease);
+}
+.modal--wide { width: min(100%, 580px); }
+.modal__head { display: flex; align-items: flex-start; gap: 12px; padding: 20px 20px 0; }
+.modal__titles { flex: 1; min-width: 0; }
+.modal__title { font-size: 18px; font-weight: 700; letter-spacing: -.2px; }
+.modal__text { margin-top: 4px; font-size: 13.5px; color: var(--text-2); }
+.modal__text:empty { display: none; }
+.modal__x { margin: -4px -6px 0 0; }
+.modal__body { padding: 16px 20px 0; display: flex; flex-direction: column; gap: 14px; }
+.modal__body:empty { display: none; }
+.modal__actions { display: flex; justify-content: flex-end; gap: 8px; padding: 18px 20px 20px; }
+.modal__actions:empty { display: none; }
+.modal__actions .is-left { margin-right: auto; }
